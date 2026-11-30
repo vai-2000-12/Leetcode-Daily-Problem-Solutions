@@ -153,6 +153,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## String
 |  |
 | ------- |
+| [0038-count-and-say](https://github.com/vai-2000-12/Leetcode-Daily-Problem-Solutions/tree/master/0038-count-and-say) |
 | [0420-strong-password-checker](https://github.com/vai-2000-12/Leetcode-Daily-Problem-Solutions/tree/master/0420-strong-password-checker) |
 | [0443-string-compression](https://github.com/vai-2000-12/Leetcode-Daily-Problem-Solutions/tree/master/0443-string-compression) |
 | [0551-student-attendance-record-i](https://github.com/vai-2000-12/Leetcode-Daily-Problem-Solutions/tree/master/0551-student-attendance-record-i) |
