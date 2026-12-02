@@ -16,6 +16,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0347-top-k-frequent-elements](https://github.com/vai-2000-12/Leetcode-Daily-Problem-Solutions/tree/master/0347-top-k-frequent-elements) |
 | [0384-shuffle-an-array](https://github.com/vai-2000-12/Leetcode-Daily-Problem-Solutions/tree/master/0384-shuffle-an-array) |
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/vai-2000-12/Leetcode-Daily-Problem-Solutions/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
+| [0528-random-pick-with-weight](https://github.com/vai-2000-12/Leetcode-Daily-Problem-Solutions/tree/master/0528-random-pick-with-weight) |
 | [0598-range-addition-ii](https://github.com/vai-2000-12/Leetcode-Daily-Problem-Solutions/tree/master/0598-range-addition-ii) |
 | [0628-maximum-product-of-three-numbers](https://github.com/vai-2000-12/Leetcode-Daily-Problem-Solutions/tree/master/0628-maximum-product-of-three-numbers) |
 | [0632-smallest-range-covering-elements-from-k-lists](https://github.com/vai-2000-12/Leetcode-Daily-Problem-Solutions/tree/master/0632-smallest-range-covering-elements-from-k-lists) |
@@ -213,6 +214,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Binary Search
 |  |
 | ------- |
+| [0528-random-pick-with-weight](https://github.com/vai-2000-12/Leetcode-Daily-Problem-Solutions/tree/master/0528-random-pick-with-weight) |
 | [0633-sum-of-square-numbers](https://github.com/vai-2000-12/Leetcode-Daily-Problem-Solutions/tree/master/0633-sum-of-square-numbers) |
 | [0729-my-calendar-i](https://github.com/vai-2000-12/Leetcode-Daily-Problem-Solutions/tree/master/0729-my-calendar-i) |
 | [0731-my-calendar-ii](https://github.com/vai-2000-12/Leetcode-Daily-Problem-Solutions/tree/master/0731-my-calendar-ii) |
@@ -483,6 +485,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0303-range-sum-query-immutable](https://github.com/vai-2000-12/Leetcode-Daily-Problem-Solutions/tree/master/0303-range-sum-query-immutable) |
+| [0528-random-pick-with-weight](https://github.com/vai-2000-12/Leetcode-Daily-Problem-Solutions/tree/master/0528-random-pick-with-weight) |
 | [0731-my-calendar-ii](https://github.com/vai-2000-12/Leetcode-Daily-Problem-Solutions/tree/master/0731-my-calendar-ii) |
 | [0862-shortest-subarray-with-sum-at-least-k](https://github.com/vai-2000-12/Leetcode-Daily-Problem-Solutions/tree/master/0862-shortest-subarray-with-sum-at-least-k) |
 | [1208-get-equal-substrings-within-budget](https://github.com/vai-2000-12/Leetcode-Daily-Problem-Solutions/tree/master/1208-get-equal-substrings-within-budget) |
@@ -512,6 +515,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0357-count-numbers-with-unique-digits](https://github.com/vai-2000-12/Leetcode-Daily-Problem-Solutions/tree/master/0357-count-numbers-with-unique-digits) |
 | [0384-shuffle-an-array](https://github.com/vai-2000-12/Leetcode-Daily-Problem-Solutions/tree/master/0384-shuffle-an-array) |
+| [0528-random-pick-with-weight](https://github.com/vai-2000-12/Leetcode-Daily-Problem-Solutions/tree/master/0528-random-pick-with-weight) |
 | [0598-range-addition-ii](https://github.com/vai-2000-12/Leetcode-Daily-Problem-Solutions/tree/master/0598-range-addition-ii) |
 | [0628-maximum-product-of-three-numbers](https://github.com/vai-2000-12/Leetcode-Daily-Problem-Solutions/tree/master/0628-maximum-product-of-three-numbers) |
 | [0633-sum-of-square-numbers](https://github.com/vai-2000-12/Leetcode-Daily-Problem-Solutions/tree/master/0633-sum-of-square-numbers) |
@@ -728,4 +732,5 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0384-shuffle-an-array](https://github.com/vai-2000-12/Leetcode-Daily-Problem-Solutions/tree/master/0384-shuffle-an-array) |
+| [0528-random-pick-with-weight](https://github.com/vai-2000-12/Leetcode-Daily-Problem-Solutions/tree/master/0528-random-pick-with-weight) |
 <!---LeetCode Topics End-->
