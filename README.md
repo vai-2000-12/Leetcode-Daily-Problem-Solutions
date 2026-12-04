@@ -566,6 +566,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0386-lexicographical-numbers](https://github.com/vai-2000-12/Leetcode-Daily-Problem-Solutions/tree/master/0386-lexicographical-numbers) |
 | [0655-print-binary-tree](https://github.com/vai-2000-12/Leetcode-Daily-Problem-Solutions/tree/master/0655-print-binary-tree) |
+| [0685-redundant-connection-ii](https://github.com/vai-2000-12/Leetcode-Daily-Problem-Solutions/tree/master/0685-redundant-connection-ii) |
 | [1192-critical-connections-in-a-network](https://github.com/vai-2000-12/Leetcode-Daily-Problem-Solutions/tree/master/1192-critical-connections-in-a-network) |
 | [1254-number-of-closed-islands](https://github.com/vai-2000-12/Leetcode-Daily-Problem-Solutions/tree/master/1254-number-of-closed-islands) |
 | [2492-minimum-score-of-a-path-between-two-cities](https://github.com/vai-2000-12/Leetcode-Daily-Problem-Solutions/tree/master/2492-minimum-score-of-a-path-between-two-cities) |
@@ -578,6 +579,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0655-print-binary-tree](https://github.com/vai-2000-12/Leetcode-Daily-Problem-Solutions/tree/master/0655-print-binary-tree) |
+| [0685-redundant-connection-ii](https://github.com/vai-2000-12/Leetcode-Daily-Problem-Solutions/tree/master/0685-redundant-connection-ii) |
 | [1254-number-of-closed-islands](https://github.com/vai-2000-12/Leetcode-Daily-Problem-Solutions/tree/master/1254-number-of-closed-islands) |
 | [2471-minimum-number-of-operations-to-sort-a-binary-tree-by-level](https://github.com/vai-2000-12/Leetcode-Daily-Problem-Solutions/tree/master/2471-minimum-number-of-operations-to-sort-a-binary-tree-by-level) |
 | [2492-minimum-score-of-a-path-between-two-cities](https://github.com/vai-2000-12/Leetcode-Daily-Problem-Solutions/tree/master/2492-minimum-score-of-a-path-between-two-cities) |
@@ -590,6 +592,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Union-Find
 |  |
 | ------- |
+| [0685-redundant-connection-ii](https://github.com/vai-2000-12/Leetcode-Daily-Problem-Solutions/tree/master/0685-redundant-connection-ii) |
 | [1254-number-of-closed-islands](https://github.com/vai-2000-12/Leetcode-Daily-Problem-Solutions/tree/master/1254-number-of-closed-islands) |
 | [2076-process-restricted-friend-requests](https://github.com/vai-2000-12/Leetcode-Daily-Problem-Solutions/tree/master/2076-process-restricted-friend-requests) |
 | [2492-minimum-score-of-a-path-between-two-cities](https://github.com/vai-2000-12/Leetcode-Daily-Problem-Solutions/tree/master/2492-minimum-score-of-a-path-between-two-cities) |
@@ -602,6 +605,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Graph Theory
 |  |
 | ------- |
+| [0685-redundant-connection-ii](https://github.com/vai-2000-12/Leetcode-Daily-Problem-Solutions/tree/master/0685-redundant-connection-ii) |
 | [0882-reachable-nodes-in-subdivided-graph](https://github.com/vai-2000-12/Leetcode-Daily-Problem-Solutions/tree/master/0882-reachable-nodes-in-subdivided-graph) |
 | [0997-find-the-town-judge](https://github.com/vai-2000-12/Leetcode-Daily-Problem-Solutions/tree/master/0997-find-the-town-judge) |
 | [1192-critical-connections-in-a-network](https://github.com/vai-2000-12/Leetcode-Daily-Problem-Solutions/tree/master/1192-critical-connections-in-a-network) |
