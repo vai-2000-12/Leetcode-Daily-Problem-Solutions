@@ -58,6 +58,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2353-design-a-food-rating-system](https://github.com/vai-2000-12/Leetcode-Daily-Problem-Solutions/tree/master/2353-design-a-food-rating-system) |
 | [2401-longest-nice-subarray](https://github.com/vai-2000-12/Leetcode-Daily-Problem-Solutions/tree/master/2401-longest-nice-subarray) |
 | [2416-sum-of-prefix-scores-of-strings](https://github.com/vai-2000-12/Leetcode-Daily-Problem-Solutions/tree/master/2416-sum-of-prefix-scores-of-strings) |
+| [2444-count-subarrays-with-fixed-bounds](https://github.com/vai-2000-12/Leetcode-Daily-Problem-Solutions/tree/master/2444-count-subarrays-with-fixed-bounds) |
 | [2452-words-within-two-edits-of-dictionary](https://github.com/vai-2000-12/Leetcode-Daily-Problem-Solutions/tree/master/2452-words-within-two-edits-of-dictionary) |
 | [2461-maximum-sum-of-distinct-subarrays-with-length-k](https://github.com/vai-2000-12/Leetcode-Daily-Problem-Solutions/tree/master/2461-maximum-sum-of-distinct-subarrays-with-length-k) |
 | [2553-separate-the-digits-in-an-array](https://github.com/vai-2000-12/Leetcode-Daily-Problem-Solutions/tree/master/2553-separate-the-digits-in-an-array) |
@@ -429,6 +430,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1839-longest-substring-of-all-vowels-in-order](https://github.com/vai-2000-12/Leetcode-Daily-Problem-Solutions/tree/master/1839-longest-substring-of-all-vowels-in-order) |
 | [2090-k-radius-subarray-averages](https://github.com/vai-2000-12/Leetcode-Daily-Problem-Solutions/tree/master/2090-k-radius-subarray-averages) |
 | [2401-longest-nice-subarray](https://github.com/vai-2000-12/Leetcode-Daily-Problem-Solutions/tree/master/2401-longest-nice-subarray) |
+| [2444-count-subarrays-with-fixed-bounds](https://github.com/vai-2000-12/Leetcode-Daily-Problem-Solutions/tree/master/2444-count-subarrays-with-fixed-bounds) |
 | [2461-maximum-sum-of-distinct-subarrays-with-length-k](https://github.com/vai-2000-12/Leetcode-Daily-Problem-Solutions/tree/master/2461-maximum-sum-of-distinct-subarrays-with-length-k) |
 | [2730-find-the-longest-semi-repetitive-substring](https://github.com/vai-2000-12/Leetcode-Daily-Problem-Solutions/tree/master/2730-find-the-longest-semi-repetitive-substring) |
 | [2831-find-the-longest-equal-subarray](https://github.com/vai-2000-12/Leetcode-Daily-Problem-Solutions/tree/master/2831-find-the-longest-equal-subarray) |
@@ -675,11 +677,13 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0862-shortest-subarray-with-sum-at-least-k](https://github.com/vai-2000-12/Leetcode-Daily-Problem-Solutions/tree/master/0862-shortest-subarray-with-sum-at-least-k) |
+| [2444-count-subarrays-with-fixed-bounds](https://github.com/vai-2000-12/Leetcode-Daily-Problem-Solutions/tree/master/2444-count-subarrays-with-fixed-bounds) |
 | [3829-design-ride-sharing-system](https://github.com/vai-2000-12/Leetcode-Daily-Problem-Solutions/tree/master/3829-design-ride-sharing-system) |
 ## Monotonic Queue
 |  |
 | ------- |
 | [0862-shortest-subarray-with-sum-at-least-k](https://github.com/vai-2000-12/Leetcode-Daily-Problem-Solutions/tree/master/0862-shortest-subarray-with-sum-at-least-k) |
+| [2444-count-subarrays-with-fixed-bounds](https://github.com/vai-2000-12/Leetcode-Daily-Problem-Solutions/tree/master/2444-count-subarrays-with-fixed-bounds) |
 ## Combinatorics
 |  |
 | ------- |
