@@ -96,6 +96,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3678-smallest-absent-positive-greater-than-average](https://github.com/vai-2000-12/Leetcode-Daily-Problem-Solutions/tree/master/3678-smallest-absent-positive-greater-than-average) |
 | [3728-stable-subarrays-with-equal-boundary-and-interior-sum](https://github.com/vai-2000-12/Leetcode-Daily-Problem-Solutions/tree/master/3728-stable-subarrays-with-equal-boundary-and-interior-sum) |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/vai-2000-12/Leetcode-Daily-Problem-Solutions/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
+| [3774-absolute-difference-between-maximum-and-minimum-k-elements](https://github.com/vai-2000-12/Leetcode-Daily-Problem-Solutions/tree/master/3774-absolute-difference-between-maximum-and-minimum-k-elements) |
 | [3795-minimum-subarray-length-with-distinct-sum-at-least-k](https://github.com/vai-2000-12/Leetcode-Daily-Problem-Solutions/tree/master/3795-minimum-subarray-length-with-distinct-sum-at-least-k) |
 | [3839-number-of-prefix-connected-groups](https://github.com/vai-2000-12/Leetcode-Daily-Problem-Solutions/tree/master/3839-number-of-prefix-connected-groups) |
 | [3843-first-element-with-unique-frequency](https://github.com/vai-2000-12/Leetcode-Daily-Problem-Solutions/tree/master/3843-first-element-with-unique-frequency) |
@@ -265,6 +266,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3517-smallest-palindromic-rearrangement-i](https://github.com/vai-2000-12/Leetcode-Daily-Problem-Solutions/tree/master/3517-smallest-palindromic-rearrangement-i) |
 | [3536-maximum-product-of-two-digits](https://github.com/vai-2000-12/Leetcode-Daily-Problem-Solutions/tree/master/3536-maximum-product-of-two-digits) |
 | [3551-minimum-swaps-to-sort-by-digit-sum](https://github.com/vai-2000-12/Leetcode-Daily-Problem-Solutions/tree/master/3551-minimum-swaps-to-sort-by-digit-sum) |
+| [3774-absolute-difference-between-maximum-and-minimum-k-elements](https://github.com/vai-2000-12/Leetcode-Daily-Problem-Solutions/tree/master/3774-absolute-difference-between-maximum-and-minimum-k-elements) |
 | [3867-sum-of-gcd-of-formed-pairs](https://github.com/vai-2000-12/Leetcode-Daily-Problem-Solutions/tree/master/3867-sum-of-gcd-of-formed-pairs) |
 | [4065-rearrange-array-by-removing-distinct-values](https://github.com/vai-2000-12/Leetcode-Daily-Problem-Solutions/tree/master/4065-rearrange-array-by-removing-distinct-values) |
 ## Two Pointers
